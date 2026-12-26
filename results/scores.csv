@@ -1,0 +1,4 @@
+validation,accuracy,macro_f1,Forest,Grassland,Shrubland,Artificial
+Always forest,0.765,0.217,0.867,0.0,0.0,0.0
+Random split,0.94,0.775,0.974,0.885,0.585,0.657
+Spatial blocks,0.919,0.655,0.965,0.854,0.249,0.551
